@@ -1,3 +1,5 @@
+Name: Phạm Thị Linh Chi
+MSSV:  2A202600748
 # OrderDesk Prompt Engineering Lab
 
 Build an LLM order agent for an electronics retailer and improve its score through prompt engineering.
